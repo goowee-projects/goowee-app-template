@@ -1,0 +1,36 @@
+package template
+
+import goowee.types.Money
+import grails.gorm.MultiTenant
+import org.grails.datastore.gorm.GormEntity
+
+import java.time.LocalDateTime
+
+class TTplOrder implements GormEntity, MultiTenant<TTplOrder> {
+
+    Long id
+    LocalDateTime dateCreated
+
+    TTplCompany supplier
+    TTplCompany client
+    String ref
+    String subject
+    Money total
+
+    static embedded = [
+        'total',
+    ]
+
+    Set<TTplOrderItem> items
+    static hasMany = [
+        items: TTplOrderItem,
+    ]
+
+    static constraints = {
+        supplier nullable: false
+        client nullable: false
+        ref nullable: false
+        subject nullable: false
+    }
+
+}
