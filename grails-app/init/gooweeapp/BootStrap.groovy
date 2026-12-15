@@ -35,9 +35,9 @@ class BootStrap {
             gooweeApplication.registerPrettyPrinter(TTplCompany, '${it.name}')
             gooweeApplication.registerPrettyPrinter(TTplProduct, '${it.ref} - ${it.name}')
 
-            gooweeApplication.registerCredits('Project Management', 'Gianluca Sartori')
-            gooweeApplication.registerCredits('Software Development', 'Francesco Piceghello', 'Gianluca Sartori')
-            gooweeApplication.registerCredits('Testing', 'Francesco Piceghello', 'Gianluca Sartori')
+            gooweeApplication.registerCredits('Project Management', 'Mario Rossi')
+            gooweeApplication.registerCredits('Software Development', 'Mario Rossi', 'Giuseppe Verdi')
+            gooweeApplication.registerCredits('Testing', 'Mario Rossi', 'Giuseppe Verdi')
 
             // Main application features
             gooweeApplication.registerFeature(

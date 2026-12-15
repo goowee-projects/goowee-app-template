@@ -110,7 +110,7 @@ class TplOrderController implements ElementsController {
                 validate = TTplOrderItem
                 addKeyField('order', obj.id)
                 addField(
-                    class: Separator,
+                    class: Header,
                     id: 'items',
                     icon: 'fa-cart-shopping',
                     squeeze: true,
